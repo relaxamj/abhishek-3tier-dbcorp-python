@@ -1,0 +1,7 @@
+[
+  {"model": "employees.employee", "pk": 1, "fields": {"name": "Rahul Sharma",   "email": "rahul@company.com",   "department": "Engineering", "salary": "75000.00", "joining_date": "2024-01-15", "is_active": true}},
+  {"model": "employees.employee", "pk": 2, "fields": {"name": "Priya Patel",    "email": "priya@company.com",   "department": "Marketing",   "salary": "55000.00", "joining_date": "2024-02-20", "is_active": true}},
+  {"model": "employees.employee", "pk": 3, "fields": {"name": "Amit Kumar",     "email": "amit@company.com",    "department": "HR",          "salary": "50000.00", "joining_date": "2024-03-10", "is_active": true}},
+  {"model": "employees.employee", "pk": 4, "fields": {"name": "Sneha Gupta",    "email": "sneha@company.com",   "department": "Finance",     "salary": "65000.00", "joining_date": "2024-01-05", "is_active": true}},
+  {"model": "employees.employee", "pk": 5, "fields": {"name": "Vikram Singh",   "email": "vikram@company.com",  "department": "Sales",       "salary": "60000.00", "joining_date": "2024-04-01", "is_active": false}}
+]
